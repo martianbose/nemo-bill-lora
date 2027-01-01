@@ -1,0 +1,8 @@
+base_model: Qwen/Qwen2.5-3B-Instruct
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.05
+learning_rate: 2.0e-4
+epochs: 3
+max_seq_len: 2048
+mlflow_experiment: nemo-bill-lora-bench
